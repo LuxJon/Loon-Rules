@@ -34,9 +34,6 @@ DOMAIN,emby.886318.xyz
 # 回声公益
 DOMAIN,emby.echoflix.de
 
-# 周三晚
-DOMAIN,thxnk.cc
-
 # 桃子
 DOMAIN,white.embymv.cc
 
@@ -51,3 +48,9 @@ DOMAIN-KEYWORD,proxyz
 
 # 茶百道
 DOMAIN,live.chapanda.site
+
+# 予初
+DOMAIN,emby.yusen.us.ci
+
+# paul
+DOMAIN,cf.imetyou.top
